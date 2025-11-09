@@ -1,0 +1,7 @@
+{
+    "python.defaultInterpreterPath": "./venv/bin/python",
+    "python.terminal.activateEnvironment": true,
+    "files.autoSave": "afterDelay",
+    "editor.formatOnSave": true,
+    "python.analysis.extraPaths": ["./backend"]
+}
